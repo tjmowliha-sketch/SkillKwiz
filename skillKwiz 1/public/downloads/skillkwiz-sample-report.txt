@@ -1,0 +1,10 @@
+SkillKwiz Sample Assessment Report
+
+DEMO FILE — This is a dummy report for website demonstration purposes only.
+
+Candidate: Sample Candidate
+Assessment: General Skills Assessment
+Status: Completed
+Result: Sample result — not an actual candidate evaluation
+
+This file contains no real candidate data.
